@@ -1,0 +1,10 @@
+﻿[package]
+name = "micro_signature_v4"
+version = "4.1.0"
+edition = "2021"
+
+[dependencies]
+hmac-sha256 = "1.1"
+image = "0.25"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
